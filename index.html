@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResearchPro | Academic Document Studio</title>
+<style>
+:root{--green:#176b4b;--ink:#17231f;--muted:#68756e;--line:#e3e9e4;--bg:#f5f7f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px)}
+.brand{font-weight:800;font-size:20px;display:flex;gap:10px;align-items:center}.mark{background:var(--green);color:#fff;border-radius:10px;width:34px;height:34px;display:grid;place-items:center;font:22px Georgia}.tag{font-size:12px;color:var(--green);border:1px solid #d4e4d9;border-radius:30px;padding:6px 11px}
+main{max-width:1080px;margin:42px auto;padding:0 22px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin-bottom:32px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.7px;color:var(--green)}
+h1{font:500 clamp(38px,5vw,58px)/1.05 Georgia;margin:13px 0 17px;letter-spacing:-1.5px}.lead{color:var(--muted);max-width:500px}
+.paper{background:#fff;border:1px solid var(--line);border-radius:15px;padding:23px;box-shadow:0 14px 40px #183c2510}.page{border:1px solid #ecece7;padding:25px;min-height:230px;font:12px/1.8 Georgia}.page h3{text-align:center;font-size:13px;margin:14px 0 20px}.seal{display:inline-block;color:var(--green);border:1px solid #b9d4c2;border-radius:4px;padding:4px 8px;font:700 9px Arial;letter-spacing:.7px}
+.layout{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}.card h2{font:500 23px Georgia;margin:0 0 5px}.muted{color:var(--muted);font-size:13px;margin:0 0 18px}
+.upload-area{display:block;width:100%;min-height:150px;border:1.5px dashed #b7c9bd;border-radius:12px;padding:30px 15px;text-align:center;background:#fbfdfb;cursor:pointer;overflow:hidden}.upload-area:hover{background:#edf6f0}.upload-icon{font-size:26px;color:var(--green)}.upload-area strong{display:block}.upload-area small{color:var(--muted)}input[type=file]{display:none}
+.file-info{display:none;padding:11px 12px;border:1px solid var(--line);border-radius:8px;margin-top:10px;font-size:12px;overflow-wrap:anywhere}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.field{font-size:12px;font-weight:700}.field select{display:block;width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;margin-top:5px;color:var(--ink)}
+.checks{display:grid;gap:11px;margin:18px 0}.checks label{font-size:13px;display:flex;gap:9px;align-items:flex-start}.checks input{accent-color:var(--green);margin-top:4px}.checks small{display:block;color:var(--muted);font-size:11px}
+button{border:0;background:var(--green);color:#fff;padding:12px 16px;border-radius:9px;font-weight:700;cursor:pointer}.full{width:100%}button:disabled{opacity:.4;cursor:not-allowed}.secondary{background:#fff;color:var(--green);border:1px solid #cbdccf}
+.notice{display:none;background:#edf6f0;color:var(--green);padding:12px;border-radius:8px;margin-top:12px;font-size:12px}.pricebox{background:#f9fbf9;border:1px solid var(--line);border-radius:10px;padding:15px;margin-top:12px}.price{font:36px Georgia;margin:3px 0}.tiny{font-size:11px;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.feature{background:#fff;border:1px solid var(--line);border-radius:11px;padding:15px;font-size:13px}.feature p{color:var(--muted);font-size:11px;margin-bottom:0}
+footer{margin-top:42px;padding:22px 5vw;border-top:1px solid var(--line);font-size:11px;color:var(--muted);display:flex;justify-content:space-between}
+@media(max-width:720px){.hero,.layout{grid-template-columns:1fr}.features{grid-template-columns:1fr}.fields{grid-template-columns:1fr}main{margin:25px auto;padding:0 15px}.card{padding:17px}header{padding:0 16px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark">R</span>ResearchPro</div><span class="tag">APA 7th Edition</span></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">ACADEMIC DOCUMENT STUDIO</div><h1>Research deserves a polished presentation.</h1><p class="lead">Prepare your research document for a clean, consistent academic presentation. Review APA 7 formatting, grammar, and reference consistency while protecting your original ideas.</p><p class="tiny">DOCX &amp; PDF · Free to get started · Built for students</p></div>
+<div class="paper"><div class="page"><div style="text-align:center;font:9px Arial;letter-spacing:1.3px;color:#78837c">SAMPLE ACADEMIC PAPER</div><h3>THE INFLUENCE OF SOCIAL FACTORS<br>ON STUDENT LEARNING</h3><p style="text-align:center">Student Researcher<br>Department of Academic Studies</p><p><b>Abstract</b><br>This sample illustrates a clear academic layout with consistent typography, spacing, and section hierarchy.</p><p><b>Introduction</b><br>Research documents should communicate ideas clearly and present sources consistently.</p><span class="seal">✦ FORMATTED WITH RESEARCHPRO</span></div></div>
+</section>
+<section class="layout" id="formatter">
+<div class="card"><h2>Format your document</h2><p class="muted">Choose a research file to begin. This prototype currently demonstrates the interface only.</p>
+<label class="upload-area" for="documentFile"><span class="upload-icon">↑</span><strong>Choose a document or drag it here</strong><small>DOCX or PDF · Maximum 20 MB</small></label>
+<input id="documentFile" type="file" accept=".docx,.pdf,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+<div class="file-info" id="fileInfo"></div>
+<div class="fields"><label class="field">Paper type<select id="paperType"><option>Student paper</option><option>Professional paper</option><option>Research / conceptual paper</option></select></label><label class="field">Language<select id="language"><option>English</option><option>Filipino</option></select></label></div>
+<div class="checks">
+<label><input type="checkbox" checked><span>APA 7 layout review<small>Margins, font, spacing, headings, page numbers</small></span></label>
+<label><input type="checkbox" checked><span>Grammar and spelling correction<small>Correct language without changing meaning</small></span></label>
+<label><input type="checkbox" checked><span>Citation and reference review<small>Flag formatting issues; never invent sources</small></span></label>
+<label><input type="checkbox" checked><span>Preserve original content<small>No rewriting, added claims, or altered findings</small></span></label>
+</div>
+<button class="full" id="reviewButton" disabled>Start document review →</button><div class="notice" id="notice" role="status"></div>
+</div>
+<aside class="card"><h2>Simple, transparent pricing</h2><p class="muted">Free formatting with optional clean export.</p>
+<div class="pricebox"><b class="eyebrow">FREE EXPORT</b><div class="price">₱0</div><p class="tiny">Includes ResearchPro attribution seal.</p><span class="seal">✦ FORMATTED WITH RESEARCHPRO</span></div>
+<div class="pricebox"><b class="eyebrow">SEAL-FREE EXPORT</b><div class="price">₱99 <span class="tiny">/ document</span></div><p class="tiny">One-time payment. GCash and Maya checkout planned.</p><button class="secondary full" id="paymentButton" type="button">Preview seal removal</button></div>
+<p class="tiny">Owner access is intended to be free. Account and payment features are not connected in this prototype.</p></aside>
+</section>
+<section class="features"><div class="feature"><b>01 · Upload</b><p>Add a DOCX or PDF document.</p></div><div class="feature"><b>02 · Review</b><p>Check formatting and grammar while preserving meaning.</p></div><div class="feature"><b>03 · Export</b><p>Choose a free attributed export or paid clean export.</p></div></section>
+</main>
+<footer><span>© 2026 ResearchPro · Prototype</span><span>Formatting assistance is not institutional certification.</span></footer>
+<script>
+const fileInput=document.getElementById('documentFile');
+const fileInfo=document.getElementById('fileInfo');
+const reviewButton=document.getElementById('reviewButton');
+const notice=document.getElementById('notice');
+function showSelectedFile(file){
+ if(!file)return;
+ const extension=file.name.split('.').pop().toLowerCase();
+ if(!['docx','pdf'].includes(extension)){alert('Please choose a DOCX or PDF file.');fileInput.value='';return;}
+ if(file.size>20*1024*1024){alert('The file is larger than the 20 MB prototype limit.');fileInput.value='';return;}
+ fileInfo.textContent=file.name+' · '+(file.size/1024/1024).toFixed(2)+' MB';
+ fileInfo.style.display='block';reviewButton.disabled=false;notice.style.display='none';
+}
+fileInput.addEventListener('change',event=>showSelectedFile(event.target.files[0]));
+reviewButton.addEventListener('click',()=>{notice.style.display='block';notice.textContent='Demo only: your file is selected. Document reading, grammar processing, APA formatting, and export are not connected yet.';});
+document.getElementById('paymentButton').addEventListener('click',()=>alert('Demo only: seal removal costs ₱99 per document. GCash and Maya checkout are not connected yet.'));
+</script>
+</body>
+</html>
